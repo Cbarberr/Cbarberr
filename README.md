@@ -62,7 +62,11 @@ I enjoy working across software development and data analytics, combining techni
 
 ### Let's Connect
 
-[LinkedIn](#) · [GitHub](#)
+### Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlosbarber/)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlosnhanga35@gmail.com)
 
 ---
 *Building, learning and improving — one project at a time.*
